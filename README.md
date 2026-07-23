@@ -2,6 +2,9 @@
 
 Este projeto é um site desenvolvido em HTML e CSS com o objetivo de apresentar informações sobre tecnologia sustentável, seus impactos na sociedade, inovação corporativa e sua relação com a Ciência da Computação.
 
+# Meu Projeto
+🔗 [Acesse o site aqui](https://seuusuario.github.io/nome-do-repositorio/)
+
 ## 📖 Sobre o projeto
 
 O site foi desenvolvido como parte de um trabalho acadêmico e aborda temas como:
